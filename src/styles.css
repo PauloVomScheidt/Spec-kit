@@ -1,0 +1,91 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.app {
+  width: 100%;
+  max-width: 32rem;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+form[aria-label="Add task"] {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+form[aria-label="Add task"] input {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.filter-bar button.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.task-item label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task-title.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.empty-state {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.remaining {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
